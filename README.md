@@ -35,7 +35,7 @@ Motorsport encyclopedia website inspired by racing games and Formula-style compe
 
 ## 📈 GitHub Stats
 
-![Juan's GitHub stats](https://github-readme-stats.vercel.app/api?username=SrVitolo10&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SrVitolo10&show_icons=true&theme=tokyonight)
 
 ---
 
