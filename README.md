@@ -33,11 +33,6 @@ Motorsport encyclopedia website inspired by racing games and Formula-style compe
 
 ---
 
-## 📈 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SrVitolo10&layout=compact&theme=tokyonight)
-
----
 
 ## 🌎 Connect with me
 
